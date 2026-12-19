@@ -9,5 +9,12 @@ This repository contains the R scripts and notebooks used in the analyses presen
   <sub>An overview of the canine gut microbiome, and a comparison of the Dog Aging Project (DAP) cohort with a previously published cohort.</sub>
 </p>
 
+    
+
+<p align="center">
+  <img src="https://github.com/borenstein-lab/DAP-microbiome/blob/ac82444422959112b06863004cf57ecc5282a889/docs/microbiome_vs_metadata.svg" alt="Microbiome profiles vs. metadata" width="40%"><br>
+  <sub>Associations between microbiome profiles and main metadata categories.</sub>
+</p>
+
 ---
 For questions or comments, please contact Prof. Elhanan Borenstein at elbo@tauex.tau.ac.il .
