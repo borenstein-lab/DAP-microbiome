@@ -12,7 +12,7 @@ This repository contains the R scripts and notebooks used in the analyses presen
     
 
 <p align="center">
-  <img src="https://github.com/borenstein-lab/DAP-microbiome/blob/faac936475b02272ce3b92febc1c19085b420318/docs/microbiome_vs_metadata.svg" alt="Microbiome profiles vs. metadata" width="40%"><br>
+  <img src="https://github.com/borenstein-lab/DAP-microbiome/blob/faac936475b02272ce3b92febc1c19085b420318/docs/microbiome_vs_metadata.svg" alt="Microbiome profiles vs. metadata" width="35%"><br>
   <sub>Associations between microbiome profiles and main metadata categories.</sub>
 </p>
 
